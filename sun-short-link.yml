@@ -267,9 +267,19 @@ links:
     urls_query_name: lang
     urls:
       - name: zh_cn
-        url: https://doc.sun-panel.top/zh_cn/openapi/v1
+        url: https://doc.sun-panel.top/zh_cn/openapi/v2
       - name: en
-        url: https://doc.sun-panel.top/openapi/v1
+        url: https://doc.sun-panel.top/openapi/v2
+
+  # OpenApi 生态（浏览器扩展 / MCP / 微信小程序）文档
+  - name: v2_openApiDocEcosystem_lang
+    type: 302
+    urls_query_name: lang
+    urls:
+      - name: zh_cn
+        url: https://doc.sun-panel.top/zh_cn/openapi/v2/ecosystem.html
+      - name: en
+        url: https://doc.sun-panel.top/openapi/v2/ecosystem.html
 
   # 美化教程 文档
   - name: v2_only_name_beautify_doc_lang
